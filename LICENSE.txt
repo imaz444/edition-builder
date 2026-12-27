@@ -1,0 +1,27 @@
+Edition Builder licence
+
+Copyright (c) 2026 the maker of Edition Builder. All rights reserved.
+
+Edition Builder is free to use, but it is not open source.
+
+You may
+- install and use Edition Builder on as many of your own devices as you like, at home and at work, at no cost;
+- share the link to Edition Builder's official download page.
+
+What you make with it is yours
+Edition Builder writes files into your projects: new projects, feature blocks, templates and build scripts. You may use,
+change, sell and publish those files as part of your projects, with no payment and no need to name Edition Builder.
+
+Without written permission you may not
+- sell, rent or sublicense Edition Builder itself, or publish copies of it somewhere else;
+- change Edition Builder itself, or publish another project builder made from it or from its library of blocks and templates;
+- take Edition Builder apart to get at its source code, except where the law allows this whatever a licence says;
+- use Edition Builder's name or icon for another product.
+
+Parts made by others
+Edition Builder contains programs made by others. They keep their own licences, and nothing here limits the rights those
+licences give you. They are listed in THIRD-PARTY.txt, which is installed with the program and is also on the release page.
+
+No warranty
+Edition Builder is provided as it is, without any warranty. As far as the law allows, its maker is not
+liable for damage that comes from using it or from not being able to use it.
