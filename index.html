@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edition Builder: Lite, Pro and Full from one project</title>
+<meta name="description" content="Free Windows program that builds the plans of your app from one project. Switch features on or off for each plan, then build them all.">
+<meta property="og:title" content="Edition Builder"><meta property="og:description" content="Switch features on or off for each plan of your app, then build them all.">
+<meta property="og:image" content="https://imaz444.github.io/edition-builder/poster.webp">
+<meta name="theme-color" content="#1b2538">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="in">
+  <nav aria-label="Page"><span class="brand"><img src="icon.svg" alt="" width="36" height="36">Edition Builder</span><a href="#watch">Watch it</a><a href="#install">Install</a><a href="#know">Good to know</a><a href="https://github.com/imaz444/edition-builder/releases">All versions</a></nav>
+  <div class="first">
+    <div>
+      <h1>One project, every edition</h1>
+      <p class="lead">Choose what goes into Lite, Pro and Full. Edition Builder makes each one from the same project, so you never keep three copies of your app. Free, for Windows.</p>
+      <p class="get"><a class="btn go" data-file="setup" href="https://github.com/imaz444/edition-builder/releases/latest">Download for Windows</a><span id="ver">Newest version, from GitHub</span></p>
+    </div>
+    <div class="bars" role="img" aria-label="Three plans of one app: Full has seven features, Pro five and Lite three">
+      <div class="full"><b>Full</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="pro"><b>Pro</b><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="lite"><b>Lite</b><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</div></header>
+<main>
+<section class="watch" id="watch"><div class="in">
+  <h2>From switches to finished files</h2>
+  <video controls muted playsinline preload="none" poster="poster.webp" width="1280" height="720" aria-label="Edition Builder in use. It has no sound; the captions are in the picture."><source src="edition-builder.webm" type="video/webm"><source src="edition-builder.mp4" type="video/mp4"><a href="edition-builder.mp4">Download the video</a></video>
+</div></section>
+<section class="band"><div class="in two">
+  <div><h2>Build them all in one go</h2><p>Each plan is tested, built and checked. You get its files with their size and checksum. A plan's files leave out what the plan doesn't have.</p>
+  <ul><li>Installers and portable programs for Electron and Tauri</li><li>Zips for web sites and browser extensions</li><li>One-file programs for Python</li><li>Your own build command for anything else</li></ul></div>
+  <img src="build.webp" width="882" height="830" alt="A finished build of Lite, Pro and Full with the files of each plan" loading="lazy">
+</div></section>
+<section class="band green"><div class="in">
+  <div class="head"><h2>Start from nothing, with the parts you need</h2><p>Pick Electron, Next.js, Vite or Python and tick the features. Edition Builder writes a project that already runs, plans included.</p></div>
+  <img src="features.webp" width="1424" height="700" alt="Choosing the features of a new web app, each marked for every plan or only for some" loading="lazy">
+</div></section>
+<section class="band amber"><div class="in">
+  <div class="head"><h2>Keep your programs in one place</h2><p>Give each program you built or downloaded a card. Open it from there, and see when its project has a newer release.</p></div>
+  <img src="tools.webp" width="1424" height="300" alt="Three program cards, two of them with a newer release to update to" loading="lazy">
+  <ul class="three"><li><h3>Commands of your own</h3><p>Give a script, a program or a few steps one short name that works in cmd, PowerShell and Git Bash.</p></li><li><h3>Android apps</h3><p>Install an .apk on an emulator and open it with one press. Get new emulators from Google's list.</p></li><li><h3>One new icon</h3><p>Pick a picture, and every icon file your project uses is made from it at the right size.</p></li></ul>
+</div></section>
+<section class="band dark" id="install"><div class="in two even">
+  <div><h2>Install</h2><p><a class="btn go" data-file="setup" href="https://github.com/imaz444/edition-builder/releases/latest">Download for Windows</a></p><p>Rather not install? Take <a data-file="portable" href="https://github.com/imaz444/edition-builder/releases/latest">the portable version</a>. It is one file that unpacks itself at every start, which can take a minute.</p></div>
+  <ol><li>Open the file you downloaded. It needs no administrator rights.</li><li>If you see “Windows protected your PC”, choose <b>More info</b>, then <b>Run anyway</b>. Edition Builder is not signed yet, so Windows doesn't know its publisher.</li><li>Install <a href="https://nodejs.org">Node.js</a> if you don't have it. Builds and your own commands need it.</li></ol>
+</div></section>
+<section class="band" id="know"><div class="in"><h2>Good to know</h2><dl>
+  <div><dt>What you make is yours</dt><dd>Use, change and sell the projects you make with it. The <a href="LICENSE.txt">licence</a> says so.</dd></div>
+  <div><dt>An existing project needs a little work</dt><dd>Edition Builder proposes its features and adds the build files on a new git branch. You then mark in your code which parts belong to which feature, with a checklist to follow.</dd></div>
+  <div><dt>Your projects stay on your PC</dt><dd>It asks before it runs a project's commands. It uses the internet only to install a project's packages and to get Android files.</dd></div>
+  <div><dt>Not fully tested yet</dt><dd>Running an .apk works on emulators. On a real phone it has only been tried with a stand-in.</dd></div>
+  <div><dt>Updates</dt><dd>Edition Builder doesn't look for its own updates, so check here.</dd></div>
+  <div><dt>Removing it</dt><dd>Windows Settings, then Apps, then Edition Builder. Your list of projects, commands and tools is kept in <code>%APPDATA%\edition-builder</code>; delete that folder to remove it too.</dd></div>
+</dl></div></section>
+</main>
+<footer><div class="in"><p>Free to use, but not open source: see the <a href="LICENSE.txt">licence</a>. <a href="https://github.com/imaz444/edition-builder/releases">All versions and checksums</a>. <a href="https://github.com/imaz444/edition-builder/issues">Report a problem</a>.</p></div></footer>
+<script>
+{
+  // Points the buttons at the newest files. Without an answer they open the release page instead.
+  const kinds = {setup: /^Edition-Builder-Setup-[\d.]+\.exe$/, portable: /^Edition-Builder-[\d.]+\.exe$/}, home = 'https://github.com/imaz444/edition-builder/releases/download/';
+  fetch('https://api.github.com/repos/imaz444/edition-builder/releases/latest').then(r => r.ok ? r.json() : Promise.reject()).then(r => {
+    for (const a of document.querySelectorAll('[data-file]')) {
+      const f = r.assets.find(x => kinds[a.dataset.file].test(x.name));
+      if (f && f.browser_download_url.startsWith(home)) a.href = f.browser_download_url;
+    }
+    document.getElementById('ver').textContent = 'Version ' + r.tag_name.replace(/^v/, '') + ', ' + new Date(r.published_at).toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'});
+  }).catch(() => {});
+}
+</script>
+</body>
+</html>
