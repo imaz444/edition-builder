@@ -43,3 +43,5 @@ footer{padding-block:32px;border-top:1px solid #35435e}footer p{margin:0;max-wid
 @keyframes drop{from{transform:translateY(-70px);opacity:0}}@keyframes pop{from{transform:scale(0)}}@keyframes leave{from{opacity:1}to{opacity:0;transform:translateY(-46px)}}@keyframes slide{from{transform:translateX(110px)}}@keyframes hop{40%{transform:translateY(-22px)}}@keyframes type{from{stroke-dasharray:0 1}to{stroke-dasharray:1 0}}
 @media(max-width:820px){.first,.two,.even,.part>.in,dl{grid-template-columns:minmax(0,1fr)}.brand{width:100%}nav{gap:0 20px}.project{max-width:430px;margin:auto}.pic{width:150px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.film{min-width:0}.film video{width:100%}.hear{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:11px 20px 11px 16px;border:2px solid currentColor;border-radius:10px;background:none;color:inherit;font-family:inherit;font-size:17px;font-weight:700;line-height:1.4;cursor:pointer}.hear[hidden]{display:none}.hear:hover{background:rgb(127 140 160/.25)}.stop .hear{position:relative;background:#fff}.stop .hear:hover{background:#e3eaf3}
